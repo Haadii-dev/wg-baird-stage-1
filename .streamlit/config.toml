@@ -1,0 +1,30 @@
+# W&G Baird Sales Analytics - Streamlit theme
+
+[theme]
+base = "light"
+
+# Brand yellow. Used by st.button(type="primary"), sliders, checkboxes, focus rings.
+primaryColor = "#ffec4f"
+
+# Page background (design token: Paper) and card/widget background (Surface).
+backgroundColor = "#f4f3f0"
+secondaryBackgroundColor = "#ffffff"
+
+# Ink. Streamlit derives its own muted greys from this.
+textColor = "#101010"
+
+# Body / UI font.
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#101010"
+secondaryBackgroundColor = "#1c1c1c"
+textColor = "#d8d6ce"
+primaryColor = "#ffec4f"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = true
+
+[server]
+runOnSave = true
